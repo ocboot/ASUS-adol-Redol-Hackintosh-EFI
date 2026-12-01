@@ -1,0 +1,44 @@
+{
+  "repo": "ASUS-adol-Redol-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ASUS adol Redol",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS adol Redol (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "asus",
+    "adol",
+    "redol"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ASUS/adol Redol/ADOL I403FA VivoBook 14 X403FA F403 K403",
+      "slug": "asus-adol-redol-i403fa-vivobook-14-x403fa-f403-k403-efi",
+      "title_en": "ASUS adol Redol ADOL I403FA VivoBook 14 X403FA F403 K403",
+      "folder": "ASUS-adol-Redol-ADOL-I403FA-VivoBook-14-X403FA-F403-K403",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/adol Redol/I421FL ADOL14FLC",
+      "slug": "asus-adol-redol-i421fl-adol14flc-efi",
+      "title_en": "ASUS adol Redol I421FL ADOL14FLC",
+      "folder": "ASUS-adol-Redol-I421FL-ADOL14FLC",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/adol Redol/REDOLBOOK14FP VivoBook 14 X413FA K413FA S14 S433",
+      "slug": "asus-vivobook-14-x413fa-s433-efi",
+      "title_en": "ASUS adol Redol REDOLBOOK14FP VivoBook 14 X413FA K413FA S14 S433",
+      "folder": "ASUS-adol-Redol-REDOLBOOK14FP-VivoBook-14-X413FA-K413FA-S14-S433",
+      "version": "1.0.8"
+    }
+  ]
+}
