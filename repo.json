@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "ASUS adol Redol",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS adol Redol (3 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for ASUS adol Redol Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",

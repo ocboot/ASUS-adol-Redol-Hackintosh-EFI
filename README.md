@@ -1,43 +1,36 @@
-# ASUS adol Redol — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="ASUS adol Redol Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-Intel-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-3-green.svg)](https://ocboot.com)
+<h1 align="center">ASUS adol Redol — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-Intel-lightgrey.svg" alt="Intel" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **ASUS adol Redol** (Laptop, Intel).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>ASUS adol Redol</strong> (Laptop, Intel).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **ASUS adol Redol ADOL I403FA VivoBook 14 X403FA F403 K403** | - | - | macOS | [Download 7z](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-ADOL-I403FA-VivoBook-14-X403FA-F403-K403-EFI.7z) · [Details](https://ocboot.com/asus-adol-redol-i403fa-vivobook-14-x403fa-f403-k403-efi/) |
-| **ASUS adol Redol I421FL ADOL14FLC** | - | - | macOS | [Download 7z](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-I421FL-ADOL14FLC-EFI.7z) · [Details](https://ocboot.com/asus-adol-redol-i421fl-adol14flc-efi/) |
-| **ASUS adol Redol REDOLBOOK14FP VivoBook 14 X413FA K413FA S14 S433** | - | - | macOS | [Download 7z](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-REDOLBOOK14FP-VivoBook-14-X413FA-K413FA-S14-S433-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-14-x413fa-s433-efi/) |
+- **ASUS adol Redol ADOL I403FA VivoBook 14 X403FA F403 K403** — [EFI Download](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-ADOL-I403FA-VivoBook-14-X403FA-F403-K403-EFI.7z) · [Details](https://ocboot.com/asus-adol-redol-i403fa-vivobook-14-x403fa-f403-k403-efi/)
+- **ASUS adol Redol I421FL ADOL14FLC** — [EFI Download](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-I421FL-ADOL14FLC-EFI.7z) · [Details](https://ocboot.com/asus-adol-redol-i421fl-adol14flc-efi/)
+- **ASUS adol Redol REDOLBOOK14FP VivoBook 14 X413FA K413FA S14 S433** — [EFI Download](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-REDOLBOOK14FP-VivoBook-14-X413FA-K413FA-S14-S433-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-14-x413fa-s433-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### ASUS adol Redol ADOL I403FA VivoBook 14 X403FA F403 K403
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-Universal EFI for 8th-gen models: ASUS adol 14 2019 (ADOL-I403FA), ASUS VivoBook 14 X403FA, VivoBook F403/K403.
+## Disclaimer
 
-Known Issues:
-- Webcam does not work;
-- Replacing the battery with a non-OEM unit may cause the battery indicator to disappear (works normally with the original battery).
-
-### ASUS adol Redol REDOLBOOK14FP VivoBook 14 X413FA K413FA S14 S433
-
-ASUS RedolBook laptop (i5-10210U) running macOS Sonoma 14.
-
-Universal EFI for RedolBook 14 (adol Redol REDOLBOOK14FP), VivoBook 14 X413FA, K413FA, S14, and S433 with Comet Lake CPUs. Notes: Not compatible with Ice Lake models.
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>
