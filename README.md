@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **ASUS adol Redol ADOL I403FA VivoBook 14 X403FA F403 K403** — [EFI Download](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-ADOL-I403FA-VivoBook-14-X403FA-F403-K403-EFI.7z) · [Details](https://ocboot.com/asus-adol-redol-i403fa-vivobook-14-x403fa-f403-k403-efi/)
-- **ASUS adol Redol I421FL ADOL14FLC** — [EFI Download](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-I421FL-ADOL14FLC-EFI.7z) · [Details](https://ocboot.com/asus-adol-redol-i421fl-adol14flc-efi/)
-- **ASUS adol Redol REDOLBOOK14FP VivoBook 14 X413FA K413FA S14 S433** — [EFI Download](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-REDOLBOOK14FP-VivoBook-14-X413FA-K413FA-S14-S433-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-14-x413fa-s433-efi/)
+- **ASUS adol Redol ADOL I403FA VivoBook 14 X403FA F403 K403** — [EFI Download](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-ADOL-I403FA-VivoBook-14-X403FA-F403-K403-EFI.7z) · [Details](https://ocboot.com/asus-adol-redol-i403fa-vivobook-14-x403fa-f403-k403-hackintosh-efi/)
+- **ASUS adol Redol I421FL ADOL14FLC** — [EFI Download](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-I421FL-ADOL14FLC-EFI.7z) · [Details](https://ocboot.com/asus-adol-redol-i421fl-adol14flc-hackintosh-efi/)
+- **ASUS adol Redol REDOLBOOK14FP VivoBook 14 X413FA K413FA S14 S433** — [EFI Download](https://github.com/ocboot/ASUS-adol-Redol-Hackintosh-EFI/releases/download/latest/ASUS-adol-Redol-REDOLBOOK14FP-VivoBook-14-X413FA-K413FA-S14-S433-EFI.7z) · [Details](https://ocboot.com/asus-vivobook-14-x413fa-s433-hackintosh-efi/)
 
 ## Installation Guide
 
